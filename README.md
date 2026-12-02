@@ -179,3 +179,11 @@ MIT License，详见 [LICENSE](LICENSE)。
 
 ![题库页面](docs/screenshots/problem-list.png)
 
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/online-judge" width="100%"></a>
+
+<sub>40 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
