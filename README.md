@@ -173,12 +173,6 @@ curl http://localhost:7860/health
 
 ---
 
-## License
-
-MIT License，详见 [LICENSE](LICENSE)。
-
-![题库页面](docs/screenshots/problem-list.png)
-
 <!-- project-chart:start -->
 
 ## Project Composition
@@ -187,3 +181,11 @@ MIT License，详见 [LICENSE](LICENSE)。
 
 <sub>40 files by type · snapshot 2026-12-02</sub>
 <!-- project-chart:end -->
+
+## License
+
+MIT License，详见 [LICENSE](LICENSE)。
+
+![题库页面](docs/screenshots/problem-list.png)
+
+
